@@ -28,7 +28,7 @@ dev = [
 ]
 
 corpus = [
-    "pypdf==6.20.1",
+    "pypdf==7.2.0",
 ]
 
 [tool.setuptools.packages.find]
